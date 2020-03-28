@@ -3,9 +3,9 @@ Welcome to the JigglypuffRL wiki!
 ## Directory Structure
 
 - jigglypuffRL
-   - - deeprl
-   - - genetic
-   - - etc
+   - deeprl
+   - genetic
+   - etc
 - setup.py 
 - .gitignore
 - env.yml
