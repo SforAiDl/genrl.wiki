@@ -1,7 +1,7 @@
 ### Structure:
 
 #### 1) Algorithms
-* An algorithm must be written as a class within a `jigglypuffRL/<algo_domain>domain>/<algo_name>/<algo_name>.py` file
+* An algorithm must be written as a class within a `jigglypuffRL/<algo_domain><domain>/<algo_name>/<algo_name>.py` file
 * Must give option for policy, value function (according to policies.py and values.py) and envs.
 * The algo class should have at least the following 4 methods, `__init__()`, `select_action()`, `update_policy()` and `learn()`. Apart from these, helper functions can be added.
 * `__init__()`:
