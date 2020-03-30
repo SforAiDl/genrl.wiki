@@ -1,5 +1,3 @@
-## Coding Guidelines
-
 ### Structure:
 
 #### 1) Algorithms
@@ -34,4 +32,7 @@
 * We are following the `pylint` linter specifications.
 * In order to ensure uniformity in terms of style, reformat your code using [black](https://black.readthedocs.io/en/stable/) before merging.
 
-
+### Contributing:
+* Before working on an issue, assign it yourself to let everyone know that its taken.
+* Fork the main repository.
+* For each issue, work on a new branch to your fork. Once you have committed to it, open a PR or draft PR to this repository.
