@@ -36,3 +36,4 @@
 * Before working on an issue, assign it yourself to let everyone know that its taken.
 * Fork the main repository.
 * For each issue, work on a new branch to your fork. Once you have committed to it, open a PR or draft PR to this repository.
+* If you are working on an issue make sure to self-assign before you start working.
